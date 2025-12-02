@@ -1,0 +1,875 @@
+/* Reset styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Arial", sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: black;
+    color: white;
+    padding: 15px 20px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ff7e00;
+    text-shadow: 0px 0px 10px #ff7e00;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+    background: url('your-gym-image.jpg') no-repeat center center/cover;
+    color: white;
+    padding: 100px 20px;
+}
+
+/* Gym Title */
+.gym-title {
+    font-size: 4rem;
+    font-family: "Anton", sans-serif;
+    text-transform: uppercase;
+    text-shadow: 5px 5px 10px rgba(255, 126, 0, 0.8);
+    letter-spacing: 2px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.gym-title span {
+    color: #ff7e00;
+    text-shadow: 3px 3px 10px #ff4500;
+}
+
+/* Sub Text */
+.sub-text {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #ff7e00;
+}
+
+/* CTA Button */
+.cta-btn {
+    margin-top: 15px;
+    padding: 12px 24px;
+    background: #ff7e00;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    transition: 0.3s;
+    border-radius: 5px;
+    box-shadow: 0px 0px 15px rgba(255, 126, 0, 0.8);
+}
+
+.cta-btn:hover {
+    background: #ff4500;
+    transform: scale(1.1);
+}
+/* Image box */
+.image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.image-box {
+    width: 300px;
+    height: 300px;
+    border: 2px solid rgb(255, 89, 0);
+    border-radius: 10px; /* Rounded corners */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 165, 0, 0.1); /* Subtle orange background */
+    box-shadow: 0px 0px 15px rgba(255, 106, 0, 0.6); /* Glowing orange shadow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.image-box img {
+    width: 90%;
+    height: 90%;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.image-box:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 0px 25px rgba(255, 111, 0, 0.9); /* Stronger glow on hover */
+}
+/* Moving Fitness Icon */
+.fitness-icon {
+    position: absolute;
+    bottom: 10%;
+    left: -10%;
+    font-size: 50px;
+    color: #ff7e00;
+    animation: moveFitness 5s linear infinite;
+}
+
+@keyframes moveFitness {
+    0% {
+        transform: translateX(-100px);
+    }
+    50% {
+        transform: translateX(50vw);
+    }
+    100% {
+        transform: translateX(100vw);
+    }
+}
+
+/* Gym-Themed Icons */
+.gym-icons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.animated-icon {
+    font-size: 50px;
+    color: #ff7e00;
+    animation: bounce 1.5s infinite alternate;
+}
+
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Fade-in Effect */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background: black;
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links li {
+        padding: 10px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h1 {
+        font-size: 3.5rem;
+    }
+
+    .hero p {
+        font-size: 1.5rem;
+    }
+
+    .cta-btn {
+        font-size: 1rem;
+    }
+}
+
+/* About Section */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: #fff;
+    text-align: center;
+}
+.about-section {
+    position: relative;
+    padding: 50px 20px;
+    background: linear-gradient(to bottom, #1c1c1c, #111);
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(253, 110, 15, 0.4);
+    margin: 100px auto;
+    width: 80%;
+    max-width: 600px;
+}
+
+/* Title Glow Effect */
+.glow-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #fd882e;
+    text-shadow: 0 0 10px #f57f2b, 0 0 20px #fe8229;
+}
+
+/* Subtitle */
+.glow-subtitle {
+    font-size: 22px;
+    font-weight: bold;
+    color: #fa840f;
+    margin-top: 20px;
+}
+
+/* Features List */
+.features {
+    text-align: left;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.features p {
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.features i {
+    font-size: 20px;
+    margin-right: 10px;
+    color: #fc8b11;
+    text-shadow: 0 0 10px #fd951d;
+}
+
+/* Join Button */
+.join-btn {
+    margin-top: 20px;
+    padding: 12px 24px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #111;
+    background: linear-gradient(to right, #ff7b00, #ff5900);
+    border: none;
+    border-radius: 25px;
+    box-shadow: 0 0 15px #ff7700;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.join-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #ed8a27;
+}
+
+/* Glowing Particles */
+.glow-particles {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: rgba(255, 149, 0, 0.826);
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(255, 64, 0, 0.9);
+    animation: float 4s infinite linear;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { transform: translateY(-50px); opacity: 0; }
+}
+/* Membership plans */
+body {
+    color: #ebe5e2d3;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Membership Section */
+.membership-container {
+    width: 80%;
+    margin: 80px auto;
+}
+
+/* Plan Cards */
+.plans {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.plan-card {
+    background: rgba(42, 42, 42, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    width: 280px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.plan-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 0px 20px rgba(255, 165, 0, 0.6);
+}
+
+/* Recommended Plan Badge */
+.badge {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background: rgb(244, 129, 35);
+    padding: 5px 10px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* Icons */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+ul li i {
+    margin-right: 8px;
+    color: rgb(244, 114, 20);
+}
+
+/* Sign-Up Button */
+.sign-up-btn {
+    background: #f9760b;
+    color: rgb(7, 5, 5);
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+    animation: pulse 1.5s infinite;
+}
+
+.sign-up-btn:hover {
+    background: rgb(255, 101, 12);
+    transform: scale(1.1);
+}
+
+/* Animated Button */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* Price Toggle */
+.price-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 24px;
+    margin: 0 10px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: 0.4s;
+    border-radius: 34px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 16px;
+    width: 16px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: rgb(255, 106, 0);
+}
+
+input:checked + .slider:before {
+    transform: translateX(26px);
+}
+
+/* Fitness plan */
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0a0a0a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Heading */
+h2 {
+    font-size: 2rem;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+/* Program Cards Container */
+.program-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Card Styling */
+.program-card {
+    width: 250px;
+    height: 180px;
+    perspective: 1000px;
+    cursor: pointer;
+}
+
+/* Inner Card - Enables Flip */
+.card-inner {
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(255, 119, 0, 0.641);
+}
+
+/* Flip Effect */
+.program-card.flipped .card-inner {
+    transform: rotateY(180deg);
+}
+
+/* Front and Back Styles */
+.front, .back {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    backface-visibility: hidden;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Front Side */
+.front {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.1);
+    transition: all 0.5s ease-in-out;
+}
+
+.front:hover {
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+/* Back Side */
+.back {
+    background: linear-gradient(45deg, #ff7e00, #ff7300);
+    transform: rotateY(180deg);
+    color: #0a0a0a;
+    padding: 10px;
+}
+
+/* Icons */
+.front i {
+    font-size: 35px;
+    margin-bottom: 10px;
+    color: #f9740f;
+    transition: transform 0.5s;
+}
+
+.front:hover i {
+    transform: scale(1.1);
+    text-shadow: 0 0 10px rgba(255, 98, 0, 0.6);
+}
+
+/* Tilt Effect */
+.program-card:hover {
+    transform: scale(1.05);
+    transition: 0.5s ease-in-out;
+}
+/* Ensures smooth flipping animation */
+.card-inner {
+    transition: transform 1s ease-in-out;
+}
+
+/* BMI  */
+#bmi-section {
+    text-align: center;
+    padding: 50px;
+    background: #121212;
+    color: white;
+}
+
+.bmi-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bmi-box {
+    background: #262625;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0px 0px 10px rgba(255, 106, 0, 0.759);
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+    border: 1px solid rgb(255, 119, 0);
+    background: #333;
+    color: white;
+    border-radius: 5px;
+}
+
+button {
+    background: rgb(255, 119, 0);
+    color: black;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.5s;
+}
+
+button:hover {
+    background: rgb(226, 87, 7);
+    color: black;
+}
+
+#bmi-output {
+    margin-top: 15px;
+    opacity: 0; /* Initially hidden */
+    transform: translateY(10px);
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+}
+
+#bmi-output.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#program-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#program-icon {
+    width: 50px;
+    height: 50px;
+    margin: 10px;
+}
+
+/* Footer Styling */
+footer {
+    background: linear-gradient(to right, #f78d41, #f4f3f3d5); /* Yellow gradient */
+    padding: 20px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 0px -2px 5px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Footer Text */
+  .footer-content p {
+    font-size: 14px;
+    color: #222; /* Dark text for contrast */
+    margin-bottom: 10px;
+  }
+  .footer-text {
+    color: #000; /* Change to black or any dark color */
+  }
+  
+  /* Social Icons */
+  .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+  }
+  
+  /* Icon Styling */
+  .icon {
+    text-decoration: none;
+    font-size: 24px;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #222; /* Dark color for contrast */
+    transition: 0.3s ease-in-out;
+  }
+  
+  /* Youtube */
+  .youtube{
+    background: #fe6b16;
+  }
+  
+  .youtube:hover {
+    background: #ff4a1c;
+  }
+  
+  /* Instagram */
+  .instagram {
+    background: #fd641c;
+  }
+  
+  .instagram:hover {
+    background: #ff792c;
+  }
+  
+  /* WhatsApp */
+  .whatsapp {
+    background: #f34f09;
+  }
+  
+  .whatsapp:hover {
+    background: #f6632a;
+  }
+  
+    /* Footer */
+  
+    .footer__blur {
+      bottom: 0;
+      right: 0;
+    }
+    
+    .footer__logo {
+      max-width: 150px;
+      margin-bottom: 2rem;
+    }
+    
+    .footer__col p {
+      margin-bottom: 2rem;
+      color: var(--text-light);
+    }
+    
+    .footer__socials {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    
+    .footer__socials a {
+      padding: 5px 10px;
+      font-size: 1.25rem;
+      color: var(--secondary-color);
+      border: 1px solid var(--secondary-color);
+      border-radius: 100%;
+      transition: 0.5s;
+    }
+    
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #333; /* Dark background for footer */
+      color: #f1c40f; /* Yellow text for footer */
+      position: relative;
+      bottom: 0;
+      width: 100%;
+    }
+    
+    /* Default Dark Mode */
+  body {
+    background-color: #000;
+    color: #ccc;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+    transition: background 0.5s, color 0.5s;
+  }
+  
+  .container {
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+  }
+  
+  .logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: fadeIn 1s ease-in-out;
+  }
+  
+  .logo i {
+    font-size: 40px;
+    color: rgb(249, 96, 19);
+    animation: bounce 0.5s infinite alternate;
+  }
+  
+  .logo h1 {
+    color: #ebe9e9;
+    font-size: 24px;
+    margin: 5px 0;
+  }
+  
+  .contact-info {
+    margin-top: 20px;
+  }
+  
+  .info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 15px;
+    transition: transform 0.3s;
+  }
+  
+  .info:hover {
+    transform: scale(1.1);
+  }
+  
+  .info i {
+    font-size: 20px;
+    color: rgb(255, 102, 36);
+  }
+  
+  .info p {
+    font-size: 16px;
+    margin: 0;
+  }
+  
+  /* Dark Mode Toggle Button */
+  #dark-mode-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #222;
+    color: rgb(238, 237, 229);
+    border: none;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background 0.3s;
+  }
+  
+  #dark-mode-toggle:hover {
+    background: #555;
+  }
+  
+  /* Light Mode */
+  .light-mode {
+    background-color: #fff;
+    color: #000;
+  }
+  
+  .light-mode .info i {
+    color: #f78543;
+  }
+  
+  .light-mode .logo i {
+    color: #fe6f28;
+  }
+  
+  /* Animations */
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  @keyframes bounce {
+    from { transform: translateY(0); }
+    to { transform: translateY(-10px); }
+  }

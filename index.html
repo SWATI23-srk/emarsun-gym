@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMARSUN Gym - Membership, Programs, and BMI</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Anton&family=Oswald:wght@300;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://kit.fontawesome.com/YOUR-FONT-AWESOME-KIT.js" crossorigin="anonymous" defer></script> 
+    
+    <link rel="stylesheet" href="style.css">
+    <!-- Before </body> -->
+    <script src="script.js"></script>
+
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">EMARSUN</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#membership">Membership</a></li>
+            <li><a href="#program">Program</a></li>
+            <li><a href="#bmi-section">Fitness</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="hero">
+        <h1 class="gym-title">GET YOUR <span>PERFECT</span> SHAPE</h1>
+        <p class="sub-text">BECOME STRONGER</p>
+        <p>Join us to transform your body and mind.</p>
+        <button class="cta-btn">Learn More</button>
+    </section>
+    
+    <div class="image-container">
+        <div class="image-box">
+            <img src="gym3.jpg" alt="Gym Image 1">
+        </div>
+        <div class="image-box">
+            <img src="gym1.png" alt="Gym Image 2">
+        </div>
+        <div class="image-box">
+            <img src="gym2.jpg" alt="Gym Image 3">
+        </div>
+    </div>
+
+    <div class="fitness-icon">
+        <i class="fa-solid fa-running"></i>
+    </div>
+
+    <div class="gym-icons">
+        <i class="fa-solid fa-dumbbell animated-icon"></i>
+        <i class="fa-solid fa-heart-pulse animated-icon"></i>
+        <i class="fa-solid fa-biking animated-icon"></i>
+    </div>
+    
+    <section class="about-section" id="about">
+        <div class="glow-particles"></div> 
+
+        <div class="about-content">
+            <h2 class="glow-title">ABOUT US</h2>
+            <p class="intro-text">At Emarsun Unisex Gym, we're not just about workouts—we're about transformation...</p>
+            
+            <h3 class="glow-subtitle">Why Choose Us?</h3>
+            
+            <div class="features">
+                <p><i class="fa-solid fa-dumbbell"></i> <strong>Professional Guidance</strong> – Our trainers personalize your plan.</p>
+                <p><i class="fa-solid fa-gears"></i> <strong>Advanced Equipment</strong> – Cutting-edge machines and free weights.</p>
+                <p><i class="fa-solid fa-users"></i> <strong>Supportive Community</strong> – A motivating gym atmosphere.</p>
+            </div>
+
+            <button class="join-btn">Join Now</button>
+        </div>
+    </section>
+    
+    <div class="membership-container" id="membership">
+        <h2>Membership Plans</h2>
+
+        <div class="price-toggle">
+            <span>Monthly</span>
+            <label class="switch">
+                <input type="checkbox" id="price-toggle">
+                <span class="slider round"></span>
+            </label>
+            <span>Yearly</span>
+        </div>
+
+        <div class="plans">
+            <div class="plan-card">
+                <h3>Basic</h3>
+                <p class="price">₹<span class="price-value" data-monthly="1000" data-yearly="10000">1,000</span></p>
+                <ul>
+                    <li><i class="fas fa-wifi"></i> Free Wi-Fi</li>
+                    <li><i class="fas fa-lock"></i> Locker Facility</li>
+                    <li><i class="fas fa-dumbbell"></i> Cardio & Strength Equipment</li>
+                </ul>
+                <button class="sign-up-btn">Sign Up</button>
+            </div>
+
+            <div class="plan-card recommended">
+                <span class="badge">⭐ Recommended</span>
+                <h3>Premium</h3>
+                <p class="price">₹<span class="price-value" data-monthly="1200" data-yearly="12000">1,200</span></p>
+                <ul>
+                    <li><i class="fas fa-user"></i> Personal Trainer (2 Sessions/Month)</li>
+                    <li><i class="fas fa-users"></i> Group Fitness Classes</li>
+                    <li><i class="fas fa-chart-line"></i> Body Composition Analysis</li>
+                </ul>
+                <button class="sign-up-btn">Sign Up</button>
+            </div>
+
+            <div class="plan-card">
+                <h3>Elite</h3>
+                <p class="price">₹<span class="price-value" data-monthly="1500" data-yearly="15000">1,500</span></p>
+                <ul>
+                    <li><i class="fas fa-utensils"></i> Custom Diet Plan</li>
+                    <li><i class="fas fa-infinity"></i> Unlimited Personal Training</li>
+                    <li><i class="fas fa-heartbeat"></i> Recovery Perks & Stretching</li>
+                </ul>
+                <button class="sign-up-btn">Sign Up</button>
+            </div>
+        </div>
+    </div>
+
+    <section class="programs" id="program">
+        <h2>EXPLORE OUR PROGRAM</h2>
+        <div class="program-container">
+            
+            <div class="program-card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="front">
+                        <i class="fas fa-dumbbell"></i>
+                        <h3>Strength</h3>
+                        <p>Unlock your full strength potential.</p>
+                    </div>
+                    <div class="back">
+                        <p>Build muscle, endurance, and confidence.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="program-card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="front">
+                        <i class="fas fa-heartbeat"></i>
+                        <h3>Physical Fitness</h3>
+                        <p>Improve your overall health and stamina.</p>
+                    </div>
+                    <div class="back">
+                        <p>Boost flexibility, agility, and cardiovascular health.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="program-card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="front">
+                        <i class="fas fa-fire"></i>
+                        <h3>Fat Loss</h3>
+                        <p>Burn fat effectively with expert guidance.</p>
+                    </div>
+                    <div class="back">
+                        <p>High-intensity workouts and diet plans for sustainable fat loss.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="program-card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="front">
+                        <i class="fas fa-weight"></i>
+                        <h3>Weight Gain</h3>
+                        <p>Gain weight the healthy way.</p>
+                    </div>
+                    <div class="back">
+                        <p>Structured nutrition & training for lean mass growth.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="bmi-section">
+        <h2>Check Your BMI & Get a Fitness Plan</h2>
+        <div class="bmi-container">
+            <div class="bmi-box">
+                <label for="height">Height (cm):</label>
+                <input type="number" id="height" placeholder="Enter height in cm">
+
+                <label for="weight">Weight (kg):</label>
+                <input type="number" id="weight" placeholder="Enter weight in kg">
+
+                <button onclick="calculateBMI()">Calculate BMI</button>
+
+                <div id="bmi-output">
+                    <h3 id="bmi-result"></h3>
+                    <div id="program-container">
+                        <img id="program-icon" src="" alt="" style="display: none;">
+                        <h4 id="program-suggestion"></h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container" id="contact">
+        <button id="dark-mode-toggle">
+            <i class="fas fa-moon"></i>
+        </button>
+
+        <div class="logo">
+            <i class="fas fa-dumbbell"></i>
+            <h1>EMARSUN</h1>
+        </div>
+
+        <div class="contact-info">
+            <div class="info">
+                <i class="fas fa-home"></i>
+                <p>Emarsun Unisex Gym, near Ganesh Hospital, Savarkar Nagar, Thane 400606</p>
+            </div>
+            <div class="info">
+                <i class="fas fa-envelope"></i>
+                <p>Emarsunfamilygym@gmail.com</p>
+            </div>
+            <div class="info">
+                <i class="fas fa-phone-alt"></i>
+                <p>+91 99300 58866</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>© 2025 Emarsun All Rights Reserved.</p>
+            <div class="social-icons">
+                <a href="https://youtube.com/@emarsungym3002?si=Rq9FMg3VF-9qCkbo" target="_blank" class="icon youtube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="https://www.instagram.com/emarsun_unisex_gym?igsh=MTVucWprZW91MTFkYw==" target="_blank" class="icon instagram">
+                    <i class="fab fa-instagram"></i>
+                  </a>
+                  <a href="https://wa.me/919930058866" class="icon whatsapp"> 
+                      <i class="fa-brands fa-whatsapp"></i> 
+                  </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script> 
+</body>
+</html>
